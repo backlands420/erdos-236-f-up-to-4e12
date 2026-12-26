@@ -1,0 +1,21 @@
+A DUMP_SAME bytes=500000000
+ hist bf==f236r: True {12: 297982, 13: 109209, 14: 37326, 15: 11421, 16: 3201, 17: 869, 18: 221, 19: 36, 20: 10, 22: 1, 25: 1}
+ hits bf==f236r: True  bf==production log: True  n_hits 2 2
+B DUMP_SAME bytes=500000000
+ hist bf==f236r: True {12: 295019, 13: 108689, 14: 37384, 15: 11593, 16: 3266, 17: 916, 18: 218, 19: 47, 20: 13, 21: 1, 22: 1, 25: 1}
+ hits bf==f236r: True  bf==production log: True  n_hits 3 3
+C DUMP_SAME bytes=500000000
+ hist bf==f236r: True {12: 279967, 13: 101273, 14: 34130, 15: 10725, 16: 2939, 17: 799, 18: 187, 19: 31, 20: 13, 21: 1, 22: 1}
+ hits bf==f236r: True  bf==production log: True  n_hits 2 2
+D DUMP_SAME bytes=500000000
+ hist bf==f236r: True {12: 313276, 13: 115559, 14: 39785, 15: 12593, 16: 3577, 17: 992, 18: 240, 19: 50, 20: 3, 21: 4, 22: 1}
+ hits bf==f236r: True  bf==production log: True  n_hits 5 5
+E DUMP_SAME bytes=250000000
+ hist bf==f236r: True {12: 137049, 13: 48940, 14: 16224, 15: 5178, 16: 1376, 17: 347, 18: 87, 19: 19, 20: 3, 21: 1}
+ hits bf==f236r: True  bf==production log: True  n_hits 1 1
+F DUMP_SAME bytes=250000000
+ hist bf==f236r: True {12: 144793, 13: 53217, 14: 18060, 15: 5687, 16: 1658, 17: 412, 18: 102, 19: 20, 20: 2}
+ hits bf==f236r: True  bf==production log: True  n_hits 0 0
+G DUMP_SAME bytes=250000000
+ hist bf==f236r: True {12: 164128, 13: 60974, 14: 21248, 15: 6807, 16: 2045, 17: 507, 18: 136, 19: 27, 20: 5, 22: 1}
+ hits bf==f236r: True  bf==production log: True  n_hits 1 1
